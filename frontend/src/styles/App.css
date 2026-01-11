@@ -1,0 +1,10 @@
+.titler {
+  text-transform: uppercase;
+  font-size: small;
+}
+
+.smart-select {
+  background-color: transparent;
+  border: none;
+  outline: none;
+}

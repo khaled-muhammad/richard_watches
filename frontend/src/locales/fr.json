@@ -1,0 +1,105 @@
+{
+    "nav": {
+        "collections": "Collections",
+        "about": "À Propos",
+        "contact": "Contact",
+        "wishlist": "Liste de Souhaits",
+        "profile": "Profil",
+        "cart": "Panier"
+    },
+    "footer": {
+        "tagline": "Capturer l'essence du temps à travers un savoir-faire exceptionnel et une horlogerie d'avant-garde. Chaque garde-temps témoigne de notre dévouement à la précision et au luxe.",
+        "maison": "Maison",
+        "ourStory": "Notre Histoire",
+        "boutiques": "Boutiques",
+        "concierge": "Conciergerie",
+        "customerCare": "Service Client",
+        "shipping": "Livraison & Retours",
+        "productCare": "Entretien des Produits",
+        "warranty": "Garantie",
+        "journal": "Journal",
+        "newsletterText": "Abonnez-vous pour recevoir des mises à jour sur les nouvelles collections et événements exclusifs.",
+        "emailPlaceholder": "votre@email.com",
+        "privacyPolicy": "Politique de Confidentialité",
+        "copyright": "RICHARD WATCHES. TOUS DROITS RÉSERVÉS.",
+        "cookies": "Cookies",
+        "terms": "Conditions Générales",
+        "legal": "Mentions Légales"
+    },
+    "home": {
+        "hero": "Garde-Temps Exceptionnels",
+        "materials": "Matériaux"
+    },
+    "cart": {
+        "title": "Panier",
+        "subtitle": "Examinez votre sélection de garde-temps exceptionnels.",
+        "quantity": "Qté",
+        "remove": "Retirer",
+        "empty": "Votre panier est vide",
+        "emptyText": "Explorez nos collections pour trouver votre prochain garde-temps.",
+        "continueShopping": "Continuer les Achats",
+        "orderSummary": "Récapitulatif",
+        "subtotal": "Sous-total",
+        "shipping": "Livraison",
+        "complimentary": "Offerte",
+        "tax": "Taxe",
+        "total": "Total",
+        "checkout": "Commander"
+    },
+    "wishlist": {
+        "title": "Ma Liste de Souhaits",
+        "subtitle": "Garde-temps que vous avez admirés et sauvegardés.",
+        "addToBag": "Ajouter au Panier",
+        "empty": "Votre liste est vide",
+        "emptyText": "Commencez à sauvegarder vos garde-temps préférés.",
+        "explore": "Explorer les Collections"
+    },
+    "profile": {
+        "title": "Mon Compte",
+        "subtitle": "Gérez vos préférences et historique de commandes.",
+        "editProfile": "Modifier le Profil",
+        "orderHistory": "Historique des Commandes",
+        "accountSettings": "Paramètres du Compte",
+        "signOut": "Déconnexion",
+        "recentOrders": "Commandes Récentes",
+        "orderId": "N° Commande",
+        "date": "Date",
+        "total": "Total",
+        "status": "Statut",
+        "delivered": "Livré"
+    },
+    "contact": {
+        "title": "Contactez-Nous",
+        "subtitle": "Nous sommes là pour vous aider.",
+        "getInTouch": "Nous Contacter",
+        "description": "Que vous ayez une question sur nos collections ou besoin d'assistance, notre équipe est à votre disposition.",
+        "email": "Email",
+        "phone": "Téléphone",
+        "boutique": "Boutique",
+        "sendMessage": "Envoyer un Message",
+        "firstName": "Prénom",
+        "lastName": "Nom",
+        "emailAddress": "Adresse Email",
+        "message": "Message",
+        "messagePlaceholder": "Comment pouvons-nous vous aider?",
+        "send": "Envoyer"
+    },
+    "watchDetail": {
+        "limitedTo": "Limité à",
+        "pieces": "pièces",
+        "addToBag": "Ajouter au Panier",
+        "technicalSpecs": "Spécifications Techniques",
+        "case": "Boîtier",
+        "diameter": "Diamètre",
+        "movement": "Mouvement",
+        "waterResistance": "Étanchéité"
+    },
+    "collections": {
+        "title": "Collections",
+        "subtitle": "Explorez notre sélection de garde-temps exceptionnels."
+    },
+    "about": {
+        "title": "À Propos",
+        "subtitle": "Découvrez l'histoire de Richard Watches."
+    }
+}

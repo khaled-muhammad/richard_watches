@@ -1,0 +1,226 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Single:wght@100..900&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Noto+Sans+Syriac+Western:wght@100..900&family=Smooch+Sans:wght@100..900&display=swap');
+
+body {
+  width: 100%;
+  position: relative;
+  background-color: #030303;
+  background-image:
+    radial-gradient(at 80% 20%, hsla(42, 60%, 50%, 0.25) 0%, transparent 60%),
+    radial-gradient(at 20% 80%, hsla(15, 75%, 55%, 0.2) 0%, transparent 60%),
+    radial-gradient(at 10% 10%, hsla(210, 30%, 40%, 0.3) 0%, transparent 50%),
+    radial-gradient(at 50% 50%, hsla(260, 10%, 40%, 0.1) 0%, transparent 70%),
+    radial-gradient(at 90% 90%, hsla(45, 80%, 40%, 0.2) 0%, transparent 50%);
+}
+
+#root {
+  filter: contrast(120%) brightness(110%);
+  min-height: 100vh;
+}
+
+body::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle, transparent 20%, rgba(0, 0, 0, 0.8) 100%);
+  pointer-events: none;
+  z-index: -1;
+}
+
+.navbar-glassy {
+  padding: 1.5rem 0;
+  transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  background: transparent;
+}
+
+.navbar-container {
+  display: flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+  padding: 0.7rem 2.5rem;
+  border-radius: 100px;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+.logo-premium {
+  font-family: "Google Sans", serif;
+  font-size: 1.5rem;
+  letter-spacing: -1px;
+  color: #f1d27d !important;
+  text-decoration: none;
+  flex: 0 0 auto;
+}
+
+.nav-link {
+  font-family: "Google Sans", sans-serif;
+  color: rgba(255, 255, 255, 0.8) !important;
+  font-size: 0.7rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin: 0 12px;
+  position: relative;
+  transition: 0.3s;
+  text-decoration: none;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 1px;
+  bottom: -4px;
+  left: 0;
+  background-color: #f1d27d;
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+.nav-link:hover {
+  color: #fff !important;
+}
+
+.nav-utils-right {
+  display: flex;
+  align-items: center;
+  flex: 0 0 auto;
+}
+
+.util-group {
+  font-family: "Google Sans", sans-serif;
+  font-size: 0.65rem;
+  color: rgba(255, 255, 255, 0.5);
+  padding-right: 20px;
+  border-right: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.util-item-dropdown {
+  position: relative;
+}
+
+.util-item {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  transition: all 0.3s ease;
+  background-color: rgba(255, 255, 255, 0.103);
+  padding: 4px 8px;
+  border-radius: 12px;
+  color: wheat;
+  user-select: none;
+}
+
+.util-item:hover {
+  color: #f1d27d;
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+.util-dropdown {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  min-width: 180px;
+  background: rgba(20, 20, 22, 0.95);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 0.5rem;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+  animation: dropdownFadeIn 0.2s ease;
+}
+
+@keyframes dropdownFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.util-dropdown-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.6rem 0.8rem;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: all 0.2s ease;
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 0.75rem;
+}
+
+.util-dropdown-item:hover {
+  background: rgba(241, 210, 125, 0.1);
+  color: #f1d27d;
+}
+
+.util-dropdown-item.active {
+  background: rgba(241, 210, 125, 0.15);
+  color: #f1d27d;
+}
+
+.dropdown-code {
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.dropdown-name {
+  font-size: 0.7rem;
+  opacity: 0.8;
+}
+
+.nav-icons-group {
+  gap: 18px;
+  margin-left: 20px;
+}
+
+.nav-icon-link {
+  color: rgba(255, 255, 255, 0.7);
+  transition: all 0.3s ease;
+}
+
+.nav-icon-link:hover {
+  color: #f1d27d;
+  transform: translateY(-1px);
+}
+
+.cart-badge {
+  position: absolute;
+  top: -5px;
+  right: -8px;
+  background: #d4af37;
+  color: #000;
+  font-size: 0.55rem;
+  font-weight: bold;
+  padding: 1px 4px;
+  border-radius: 50%;
+  min-width: 14px;
+  height: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (max-width: 991px) {
+  .navbar-container {
+    border-radius: 20px;
+    padding: 10px 20px;
+  }
+}
+
+
+.page {
+  padding-top: 8rem;
+}

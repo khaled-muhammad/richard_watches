@@ -1,0 +1,134 @@
+.footer {
+    background: rgba(10, 10, 12, 0.8);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    padding: 5rem 0 2rem 0;
+    color: white;
+    margin-top: 5rem;
+}
+
+.footer-column-title {
+    font-family: "Google Sans", serif;
+    font-size: 0.9rem;
+    color: #f1d27d;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 2rem;
+    font-weight: 500;
+}
+
+.footer-logo {
+    font-family: "Google Sans", serif;
+    font-size: 1.5rem;
+    color: #f1d27d;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 1.5rem;
+}
+
+.footer-tagline {
+    color: rgba(255, 255, 255, 0.6);
+    line-height: 1.8;
+    font-size: 0.95rem;
+    margin-bottom: 2rem;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-link-item {
+    margin-bottom: 1rem;
+}
+
+.footer-link {
+    color: rgba(255, 255, 255, 0.5);
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.footer-link:hover {
+    color: #f1d27d;
+    transform: translateX(5px);
+}
+
+.social-links {
+    display: flex;
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.social-link {
+    color: rgba(255, 255, 255, 0.4);
+    transition: all 0.3s ease;
+}
+
+.social-link:hover {
+    color: #f1d27d;
+    transform: translateY(-3px);
+}
+
+.newsletter-form {
+    position: relative;
+    margin-top: 1rem;
+}
+
+.newsletter-input {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 1rem 1.25rem;
+    color: white;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+}
+
+.newsletter-input:focus {
+    outline: none;
+    background: rgba(255, 255, 255, 0.05);
+    border-color: #f1d27d;
+}
+
+.footer-bottom {
+    margin-top: 5rem;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.copyright-text {
+    color: rgba(255, 255, 255, 0.3);
+    font-size: 0.8rem;
+    margin-bottom: 0;
+}
+
+.legal-links {
+    display: flex;
+    gap: 2rem;
+    justify-content: flex-end;
+}
+
+.legal-link {
+    color: rgba(255, 255, 255, 0.3);
+    text-decoration: none;
+    font-size: 0.8rem;
+    transition: color 0.3s ease;
+}
+
+.legal-link:hover {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+@media (max-width: 991.98px) {
+    .legal-links {
+        justify-content: flex-start;
+        margin-top: 1rem;
+    }
+}

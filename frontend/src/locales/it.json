@@ -1,0 +1,105 @@
+{
+    "nav": {
+        "collections": "Collezioni",
+        "about": "Chi Siamo",
+        "contact": "Contatti",
+        "wishlist": "Lista Desideri",
+        "profile": "Profilo",
+        "cart": "Carrello"
+    },
+    "footer": {
+        "tagline": "Catturare l'essenza del tempo attraverso un'artigianalità eccezionale e un'orologeria d'avanguardia. Ogni orologio è una testimonianza della nostra dedizione alla precisione e al lusso.",
+        "maison": "Maison",
+        "ourStory": "La Nostra Storia",
+        "boutiques": "Boutique",
+        "concierge": "Concierge",
+        "customerCare": "Assistenza Clienti",
+        "shipping": "Spedizione e Resi",
+        "productCare": "Cura del Prodotto",
+        "warranty": "Garanzia",
+        "journal": "Journal",
+        "newsletterText": "Iscriviti per ricevere aggiornamenti sulle nuove collezioni ed eventi esclusivi.",
+        "emailPlaceholder": "tua@email.com",
+        "privacyPolicy": "Privacy Policy",
+        "copyright": "RICHARD WATCHES. TUTTI I DIRITTI RISERVATI.",
+        "cookies": "Cookie",
+        "terms": "Termini e Condizioni",
+        "legal": "Note Legali"
+    },
+    "home": {
+        "hero": "Orologi Eccezionali",
+        "materials": "Materiali"
+    },
+    "cart": {
+        "title": "Carrello",
+        "subtitle": "Rivedi la tua selezione di orologi eccezionali.",
+        "quantity": "Qtà",
+        "remove": "Rimuovi",
+        "empty": "Il tuo carrello è vuoto",
+        "emptyText": "Esplora le nostre collezioni per trovare il tuo prossimo orologio.",
+        "continueShopping": "Continua gli Acquisti",
+        "orderSummary": "Riepilogo Ordine",
+        "subtotal": "Subtotale",
+        "shipping": "Spedizione",
+        "complimentary": "Gratuita",
+        "tax": "IVA",
+        "total": "Totale",
+        "checkout": "Procedi al Pagamento"
+    },
+    "wishlist": {
+        "title": "La Mia Lista Desideri",
+        "subtitle": "Orologi che hai ammirato e salvato.",
+        "addToBag": "Aggiungi al Carrello",
+        "empty": "La tua lista è vuota",
+        "emptyText": "Inizia a salvare i tuoi orologi preferiti.",
+        "explore": "Esplora le Collezioni"
+    },
+    "profile": {
+        "title": "Il Mio Account",
+        "subtitle": "Gestisci le tue preferenze e la cronologia degli ordini.",
+        "editProfile": "Modifica Profilo",
+        "orderHistory": "Cronologia Ordini",
+        "accountSettings": "Impostazioni Account",
+        "signOut": "Disconnetti",
+        "recentOrders": "Ordini Recenti",
+        "orderId": "ID Ordine",
+        "date": "Data",
+        "total": "Totale",
+        "status": "Stato",
+        "delivered": "Consegnato"
+    },
+    "contact": {
+        "title": "Contattaci",
+        "subtitle": "Siamo qui per assisterti.",
+        "getInTouch": "Mettiti in Contatto",
+        "description": "Che tu abbia una domanda sulle nostre collezioni o necessiti di assistenza, il nostro team è a tua disposizione.",
+        "email": "Email",
+        "phone": "Telefono",
+        "boutique": "Boutique",
+        "sendMessage": "Invia un Messaggio",
+        "firstName": "Nome",
+        "lastName": "Cognome",
+        "emailAddress": "Indirizzo Email",
+        "message": "Messaggio",
+        "messagePlaceholder": "Come possiamo aiutarti?",
+        "send": "Invia"
+    },
+    "watchDetail": {
+        "limitedTo": "Limitato a",
+        "pieces": "pezzi",
+        "addToBag": "Aggiungi al Carrello",
+        "technicalSpecs": "Specifiche Tecniche",
+        "case": "Cassa",
+        "diameter": "Diametro",
+        "movement": "Movimento",
+        "waterResistance": "Resistenza all'Acqua"
+    },
+    "collections": {
+        "title": "Collezioni",
+        "subtitle": "Esplora la nostra selezione di orologi eccezionali."
+    },
+    "about": {
+        "title": "Chi Siamo",
+        "subtitle": "Scopri la storia dietro Richard Watches."
+    }
+}

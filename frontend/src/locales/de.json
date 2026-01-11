@@ -1,0 +1,105 @@
+{
+    "nav": {
+        "collections": "Kollektionen",
+        "about": "Über Uns",
+        "contact": "Kontakt",
+        "wishlist": "Wunschliste",
+        "profile": "Profil",
+        "cart": "Warenkorb"
+    },
+    "footer": {
+        "tagline": "Die Essenz der Zeit durch außergewöhnliche Handwerkskunst und avantgardistische Uhrmacherkunst einfangen. Jede Uhr ist ein Zeugnis unserer Hingabe an Präzision und Luxus.",
+        "maison": "Maison",
+        "ourStory": "Unsere Geschichte",
+        "boutiques": "Boutiquen",
+        "concierge": "Concierge",
+        "customerCare": "Kundenservice",
+        "shipping": "Versand & Rücksendungen",
+        "productCare": "Produktpflege",
+        "warranty": "Garantie",
+        "journal": "Journal",
+        "newsletterText": "Abonnieren Sie, um Updates zu neuen Kollektionen und exklusiven Events zu erhalten.",
+        "emailPlaceholder": "ihre@email.com",
+        "privacyPolicy": "Datenschutz",
+        "copyright": "RICHARD WATCHES. ALLE RECHTE VORBEHALTEN.",
+        "cookies": "Cookies",
+        "terms": "Geschäftsbedingungen",
+        "legal": "Impressum"
+    },
+    "home": {
+        "hero": "Außergewöhnliche Zeitmesser",
+        "materials": "Materialien"
+    },
+    "cart": {
+        "title": "Warenkorb",
+        "subtitle": "Überprüfen Sie Ihre Auswahl außergewöhnlicher Zeitmesser.",
+        "quantity": "Anz.",
+        "remove": "Entfernen",
+        "empty": "Ihr Warenkorb ist leer",
+        "emptyText": "Entdecken Sie unsere Kollektionen.",
+        "continueShopping": "Weiter Einkaufen",
+        "orderSummary": "Bestellübersicht",
+        "subtotal": "Zwischensumme",
+        "shipping": "Versand",
+        "complimentary": "Kostenlos",
+        "tax": "MwSt.",
+        "total": "Gesamt",
+        "checkout": "Zur Kasse"
+    },
+    "wishlist": {
+        "title": "Meine Wunschliste",
+        "subtitle": "Zeitmesser, die Sie bewundert und gespeichert haben.",
+        "addToBag": "In den Warenkorb",
+        "empty": "Ihre Wunschliste ist leer",
+        "emptyText": "Beginnen Sie, Ihre Lieblingsuhren zu speichern.",
+        "explore": "Kollektionen Erkunden"
+    },
+    "profile": {
+        "title": "Mein Konto",
+        "subtitle": "Verwalten Sie Ihre Einstellungen und Bestellhistorie.",
+        "editProfile": "Profil Bearbeiten",
+        "orderHistory": "Bestellhistorie",
+        "accountSettings": "Kontoeinstellungen",
+        "signOut": "Abmelden",
+        "recentOrders": "Letzte Bestellungen",
+        "orderId": "Bestell-Nr.",
+        "date": "Datum",
+        "total": "Gesamt",
+        "status": "Status",
+        "delivered": "Geliefert"
+    },
+    "contact": {
+        "title": "Kontakt",
+        "subtitle": "Wir sind hier, um Ihnen zu helfen.",
+        "getInTouch": "Kontaktieren Sie Uns",
+        "description": "Ob Sie eine Frage zu unseren Kollektionen haben oder Unterstützung benötigen, unser Team steht Ihnen zur Verfügung.",
+        "email": "E-Mail",
+        "phone": "Telefon",
+        "boutique": "Boutique",
+        "sendMessage": "Nachricht Senden",
+        "firstName": "Vorname",
+        "lastName": "Nachname",
+        "emailAddress": "E-Mail-Adresse",
+        "message": "Nachricht",
+        "messagePlaceholder": "Wie können wir Ihnen helfen?",
+        "send": "Senden"
+    },
+    "watchDetail": {
+        "limitedTo": "Limitiert auf",
+        "pieces": "Stück",
+        "addToBag": "In den Warenkorb",
+        "technicalSpecs": "Technische Daten",
+        "case": "Gehäuse",
+        "diameter": "Durchmesser",
+        "movement": "Uhrwerk",
+        "waterResistance": "Wasserdichtigkeit"
+    },
+    "collections": {
+        "title": "Kollektionen",
+        "subtitle": "Entdecken Sie unsere Auswahl außergewöhnlicher Zeitmesser."
+    },
+    "about": {
+        "title": "Über Uns",
+        "subtitle": "Entdecken Sie die Geschichte hinter Richard Watches."
+    }
+}

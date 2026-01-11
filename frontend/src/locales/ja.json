@@ -1,0 +1,105 @@
+{
+    "nav": {
+        "collections": "コレクション",
+        "about": "私たちについて",
+        "contact": "お問い合わせ",
+        "wishlist": "ウィッシュリスト",
+        "profile": "プロフィール",
+        "cart": "カート"
+    },
+    "footer": {
+        "tagline": "卓越した職人技と前衛的な時計製造を通じて、時の本質を捉えます。各タイムピースは、精密さと贅沢への私たちの献身の証です。",
+        "maison": "メゾン",
+        "ourStory": "私たちの物語",
+        "boutiques": "ブティック",
+        "concierge": "コンシェルジュ",
+        "customerCare": "カスタマーケア",
+        "shipping": "配送と返品",
+        "productCare": "製品のお手入れ",
+        "warranty": "保証",
+        "journal": "ジャーナル",
+        "newsletterText": "新しいコレクションや限定イベントの最新情報を受け取るには、ご登録ください。",
+        "emailPlaceholder": "your@email.com",
+        "privacyPolicy": "プライバシーポリシー",
+        "copyright": "RICHARD WATCHES. 無断転載を禁じます。",
+        "cookies": "クッキー",
+        "terms": "利用規約",
+        "legal": "法的通知"
+    },
+    "home": {
+        "hero": "卓越したタイムピース",
+        "materials": "素材"
+    },
+    "cart": {
+        "title": "ショッピングバッグ",
+        "subtitle": "卓越したタイムピースの選択をご確認ください。",
+        "quantity": "数量",
+        "remove": "削除",
+        "empty": "バッグは空です",
+        "emptyText": "コレクションを探索して、次のタイムピースを見つけてください。",
+        "continueShopping": "ショッピングを続ける",
+        "orderSummary": "注文概要",
+        "subtotal": "小計",
+        "shipping": "配送",
+        "complimentary": "無料",
+        "tax": "税",
+        "total": "合計",
+        "checkout": "チェックアウト"
+    },
+    "wishlist": {
+        "title": "マイウィッシュリスト",
+        "subtitle": "あなたが賞賛し、保存したタイムピース。",
+        "addToBag": "バッグに追加",
+        "empty": "ウィッシュリストは空です",
+        "emptyText": "お気に入りのタイムピースを保存し始めましょう。",
+        "explore": "コレクションを探索"
+    },
+    "profile": {
+        "title": "マイアカウント",
+        "subtitle": "設定と注文履歴を管理します。",
+        "editProfile": "プロフィールを編集",
+        "orderHistory": "注文履歴",
+        "accountSettings": "アカウント設定",
+        "signOut": "サインアウト",
+        "recentOrders": "最近の注文",
+        "orderId": "注文ID",
+        "date": "日付",
+        "total": "合計",
+        "status": "ステータス",
+        "delivered": "配達済み"
+    },
+    "contact": {
+        "title": "お問い合わせ",
+        "subtitle": "お問い合わせをお待ちしております。",
+        "getInTouch": "お問い合わせ",
+        "description": "コレクションに関するご質問やサービスに関するサポートが必要な場合は、専任チームがお手伝いいたします。",
+        "email": "メール",
+        "phone": "電話",
+        "boutique": "ブティック",
+        "sendMessage": "メッセージを送信",
+        "firstName": "名",
+        "lastName": "姓",
+        "emailAddress": "メールアドレス",
+        "message": "メッセージ",
+        "messagePlaceholder": "どのようにお手伝いできますか？",
+        "send": "送信"
+    },
+    "watchDetail": {
+        "limitedTo": "限定",
+        "pieces": "個",
+        "addToBag": "バッグに追加",
+        "technicalSpecs": "技術仕様",
+        "case": "ケース",
+        "diameter": "直径",
+        "movement": "ムーブメント",
+        "waterResistance": "防水性"
+    },
+    "collections": {
+        "title": "コレクション",
+        "subtitle": "卓越したタイムピースの厳選されたセレクションをご覧ください。"
+    },
+    "about": {
+        "title": "私たちについて",
+        "subtitle": "Richard Watchesの背後にある物語を発見してください。"
+    }
+}
