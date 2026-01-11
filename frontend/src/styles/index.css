@@ -217,6 +217,44 @@ body::after {
   .navbar-container {
     border-radius: 20px;
     padding: 10px 20px;
+    transition: background 0.4s ease, border-radius 0.4s ease, padding 0.4s ease, box-shadow 0.4s ease;
+  }
+
+  .mobile-menu-open .navbar-container {
+    background: rgba(10, 10, 12, 0.98);
+    backdrop-filter: blur(25px);
+    -webkit-backdrop-filter: blur(25px);
+    border-radius: 24px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.8);
+    padding: 1.2rem 1.7rem;
+  }
+
+  /* Spacing inside the collapse container to avoid snapping after transition */
+  .navbar-collapse {
+    transition: height 0.35s ease;
+  }
+
+  .navbar-nav {
+    width: 100%;
+    text-align: center;
+    padding-top: 1rem;
+    /* Spacing always present but height is 0 when collapsed */
+    margin-top: 0.5rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+  }
+
+  .nav-link {
+    display: block;
+    padding: 0.8rem 0 !important;
+    margin: 0 !important;
+    font-size: 0.95rem;
+    opacity: 0.8;
+    transition: opacity 0.3s ease;
+  }
+
+  .nav-link:hover {
+    opacity: 1;
   }
 }
 

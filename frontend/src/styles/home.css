@@ -112,12 +112,23 @@
             rgba(0, 0, 0, 0.7) 45%,
             rgba(0, 0, 0, 0.4) 65%,
             transparent 100%);
+    -webkit-mask-image: linear-gradient(to right,
+            black 30%,
+            rgba(0, 0, 0, 0.7) 45%,
+            rgba(0, 0, 0, 0.4) 65%,
+            transparent 100%);
 }
 
 .time-tile {
     width: .5px;
     height: 4px;
     background-color: white;
+}
+
+@media (max-width: 576px) {
+    .time-styler {
+        display: none;
+    }
 }
 
 .regs {
@@ -242,23 +253,4 @@
     text-transform: uppercase;
     margin-top: 0;
     color: var(--watch-foreground, #f5f5f5);
-}
-
-.time-styler {
-    display: flex;
-    gap: 10px;
-    align-items: center;
-    font-size: x-small;
-    position: relative;
-    mask-image: linear-gradient(to right,
-            black 30%,
-            rgba(0, 0, 0, 0.7) 45%,
-            rgba(0, 0, 0, 0.4) 65%,
-            transparent 100%);
-}
-
-.time-tile {
-    width: .5px;
-    height: 4px;
-    background-color: white;
 }

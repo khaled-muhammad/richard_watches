@@ -11,6 +11,7 @@ const NavBar = () => {
   const { getCartCount } = useCart();
   const [showLanguageDropdown, setShowLanguageDropdown] = useState(false);
   const [showCurrencyDropdown, setShowCurrencyDropdown] = useState(false);
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   const cartCount = getCartCount();
 
@@ -64,12 +65,18 @@ const NavBar = () => {
   };
 
   return (
-    <nav className="navbar navbar-expand-lg fixed-top navbar-glassy">
+    <nav className={`navbar navbar-expand-lg fixed-top navbar-glassy ${isMenuOpen ? 'mobile-menu-open' : ''}`}>
       <div className="container navbar-container">
 
         <NavLink className="navbar-brand logo-premium text-uppercase" to="/">Richard Watches</NavLink>
 
-        <button className="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <button
+          className="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          onClick={() => setIsMenuOpen(!isMenuOpen)}
+        >
           <span className="navbar-toggler-icon"></span>
         </button>
 

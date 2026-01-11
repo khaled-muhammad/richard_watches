@@ -101,7 +101,7 @@ const Cart = () => {
                     <p className="premium-text">{cartItems.length} {cartItems.length === 1 ? 'item' : 'items'} in your cart</p>
                 </header>
 
-                <div className="row g-5">
+                <div className="row g-4 g-lg-5">
                     <div className="col-lg-8">
                         <AnimatePresence>
                             {cartItems.map((item) => (

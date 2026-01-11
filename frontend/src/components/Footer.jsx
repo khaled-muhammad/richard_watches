@@ -10,7 +10,7 @@ const Footer = () => {
     return (
         <footer className="footer">
             <div className="container">
-                <div className="row g-5">
+                <div className="row g-4 g-lg-5">
                     <div className="col-lg-4">
                         <NavLink to="/" className="footer-logo">Richard Watches</NavLink>
                         <p className="footer-tagline">

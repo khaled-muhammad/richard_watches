@@ -238,3 +238,15 @@
     color: white;
     font-weight: 500;
 }
+
+/* Contact Page Mobile Fixes */
+.contact-page {
+    overflow-x: hidden;
+}
+
+@media (max-width: 576px) {
+    .contact-page .text-muted {
+        word-break: break-all;
+        overflow-wrap: break-word;
+    }
+}

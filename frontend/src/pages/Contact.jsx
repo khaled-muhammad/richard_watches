@@ -17,7 +17,7 @@ const Contact = () => {
                     <p className="premium-text">{t('contact.subtitle')}</p>
                 </header>
 
-                <div className="row g-5">
+                <div className="row g-4 g-lg-5">
                     <div className="col-lg-5">
                         <div className="glass-card h-100">
                             <h2 className="fs-4 mb-4 text-uppercase letter-spacing-1">{t('contact.getInTouch')}</h2>

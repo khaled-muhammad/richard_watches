@@ -20,3 +20,6 @@ backend/.env
 
 # Logs
 *.log
+
+# Local Netlify folder
+.netlify
